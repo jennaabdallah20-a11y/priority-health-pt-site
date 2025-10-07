@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Priority Health Physical Therapy</title>
+  <meta name="description" content="Priority Health Physical Therapy: one-on-one care, injury rehab, and performance in your community. Book an appointment today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1221;--panel:#0f172a;--ink:#e5e7eb;--muted:#a1a7b3;--line:#1f2937;--brand:#38bdf8;--accent:#34d399;}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:
+      radial-gradient(1200px 600px at -10% -10%, rgba(56,189,248,.15), transparent),
+      radial-gradient(900px 500px at 110% 0%, rgba(52,211,153,.12), transparent), var(--bg);
+      color:var(--ink);font-family:Inter,system-ui,Arial,sans-serif;line-height:1.6}
+    a{color:var(--brand)} a:hover{color:#7dd3fc}
+    .container{max-width:1120px;margin:0 auto;padding:0 16px}
+    header{position:sticky;top:0;background:rgba(11,18,33,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:50}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .logo{display:flex;align-items:center;gap:10px}
+    .logo-mark{width:28px;height:28px;border-radius:6px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+    .logo-text{font-weight:800;letter-spacing:.2px}
+    .navlinks{display:flex;gap:18px;font-weight:600}
+    .btn{display:inline-block;padding:10px 16px;border:1px solid var(--brand);border-radius:12px;color:var(--brand);text-decoration:none}
+    .btn:hover{background:rgba(56,189,248,.12)}
+    .btn-solid{background:var(--brand);color:#071427;border-color:transparent}
+    .btn-solid:hover{filter:brightness(1.1)}
+    .hero{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:center;padding:48px 0}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.0));border:1px solid var(--line);border-radius:16px;padding:24px}
+    h1{font-size:clamp(30px,4.6vw,52px);line-height:1.1;margin:0 0 12px}
+    h2{font-size:clamp(22px,3.2vw,34px);margin:24px 0 8px}
+    h3{margin:10px 0 6px}
+    .kicker{color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:.85rem}
+    .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+    section{margin:30px 0}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);font-size:.9rem}
+    footer{border-top:1px solid var(--line);color:var(--muted);text-align:center;padding:26px 0;margin-top:40px}
+    ul{margin:8px 0 0 18px}
+    label input, label textarea, select{width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:#08101e;color:var(--ink)}
+    form .row{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+    table{width:100%;border-collapse:collapse}
+    th,td{border:1px solid var(--line);padding:10px;text-align:left}
+    .map{border:0;width:100%;height:320px;border-radius:16px}
+    .note{color:var(--muted);font-size:.9rem}
+    @media (max-width:960px){ .hero{grid-template-columns:1fr} .navlinks{display:none} }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"PhysicalTherapy",
+    "name":"Priority Health Physical Therapy",
+    "image":"https://example.com/og-image.jpg",
+    "url":"https://priorityhealthpt.example.com",
+    "telephone":"+1-555-123-4567",
+    "address":{"@type":"PostalAddress","streetAddress":"123 Main St","addressLocality":"Your City","addressRegion":"MI","postalCode":"48000","addressCountry":"US"},
+    "openingHoursSpecification":[
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Wednesday","Friday"],"opens":"08:00","closes":"17:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Thursday"],"opens":"09:00","closes":"19:00"}
+    ],
+    "paymentAccepted":"Cash, Credit Card, Insurance",
+    "priceRange":"$$"
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav aria-label="Primary">
+        <div class="logo"><span class="logo-mark" aria-hidden="true"></span><span class="logo-text">Priority Health PT</span></div>
+        <div class="navlinks">
+          <a href="#services">Services</a>
+          <a href="#conditions">Conditions</a>
+          <a href="#team">Team</a>
+          <a href="#insurance">Insurance</a>
+          <a href="#contact" class="btn">Book</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="home">
+      <div>
+        <p class="kicker">Evidence‑based, one‑on‑one care</p>
+        <h1>Get back to moving well.<br/>We make your recovery the priority.</h1>
+        <p class="card">Personalized physical therapy for pain, post‑op rehab, sports injuries, and performance. Every visit is 1:1 with a licensed therapist—no crowded gyms, no rushed sessions.</p>
+        <p style="margin-top:12px">
+          <a class="btn-solid" href="#contact">Book Appointment</a>
+          <a class="btn" href="tel:+15551234567" aria-label="Call Priority Health PT">Call (555) 123‑4567</a>
+        </p>
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+          <span class="pill" aria-label="Direct Access available">Direct Access ✓</span>
+          <span class="pill">Same‑week openings</span>
+          <span class="pill">Most insurances</span>
+        </div>
+      </div>
+      <div class="card" aria-labelledby="quick-facts">
+        <h2 id="quick-facts">Quick facts</h2>
+        <ul>
+          <li>Location: 123 Main St, Your City, MI 48000</li>
+          <li>Hours: Mon/Wed/Fri 8–5, Tue/Thu 9–7</li>
+          <li>Specialties: Orthopedics, Sports, Spine, Post‑Op, Vestibular</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>Services</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Evaluation & Plan of Care</h3>
+          <p>Comprehensive assessment, goal setting, and a tailored plan with manual therapy and corrective exercise.</p>
+        </article>
+        <article class="card">
+          <h3>Manual Therapy</h3>
+          <p>Joint mobilization, soft tissue techniques, and pain‑modulating methods to restore motion and reduce pain.</p>
+        </article>
+        <article class="card">
+          <h3>Post‑Operative Rehab</h3>
+          <p>Evidence‑based protocols for ACL, rotator cuff, TKA/THA, spinal surgery, and more—coordinated with your surgeon.</p>
+        </article>
+        <article class="card">
+          <h3>Sports Performance</h3>
+          <p>Return‑to‑sport testing, strength & conditioning, and injury prevention for youth and adult athletes.</p>
+        </article>
+        <article class="card">
+          <h3>Vestibular & Balance</h3>
+          <p>Treatment for dizziness, BPPV, and balance deficits to reduce falls and improve confidence.</p>
+        </article>
+        <article class="card">
+          <h3>Telehealth</h3>
+          <p>Virtual visits for coaching, progressions, and ergonomic consults when you can’t make it in person.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="conditions">
+      <h2>Conditions We Treat</h2>
+      <div class="grid">
+        <div class="card">
+          <ul>
+            <li>Back & neck pain, disc issues</li>
+            <li>Shoulder pain, rotator cuff</li>
+            <li>Knee pain, ACL/MCL, meniscus</li>
+            <li>Hip pain, labral, replacements</li>
+            <li>Ankle sprains, Achilles, plantar fasciitis</li>
+            <li>Tendonitis, overuse injuries</li>
+            <li>Post‑surgical rehab</li>
+            <li>TMJ dysfunction</li>
+          </ul>
+        </div>
+        <div class="card">
+          <ul>
+            <li>Sports injuries & return‑to‑play</li>
+            <li>Balance & falls</li>
+            <li>Postural pain & ergonomics</li>
+            <li>Headaches & cervicogenic pain</li>
+            <li>Arthritis & joint stiffness</li>
+            <li>Prehab & performance</li>
+            <li>Work‑related strains</li>
+            <li>Post‑partum core & pelvic stability*</li>
+          </ul>
+          <p class="note">*Pelvic health specialty available by request.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="team">
+      <h2>Meet the Team</h2>
+      <div class="grid">
+        <article class="card" aria-labelledby="therapist1">
+          <h3 id="therapist1">Dr. First Last, DPT</h3>
+          <p>Lead Physical Therapist. Ortho & Sports focus. Completed orthopedic residency; certified in dry needling and vestibular rehab.</p>
+        </article>
+        <article class="card" aria-labelledby="therapist2">
+          <h3 id="therapist2">First Last, PTA</h3>
+          <p>Experienced PTA supporting individualized programming, patient education, and progress tracking.</p>
+        </article>
+        <article class="card" aria-labelledby="therapist3">
+          <h3 id="therapist3">Front Desk / Care Coordinator</h3>
+          <p>Here to help with scheduling, benefits checks, and paperwork—so you can focus on feeling better.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="insurance">
+      <h2>Insurance & Payments</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>We accept</h3>
+          <ul>
+            <li>Blue Cross Blue Shield</li>
+            <li>Priority Health</li>
+            <li>Cigna</li>
+            <li>Medicare</li>
+            <li>Self‑pay packages</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>How it works</h3>
+          <p>We verify your benefits and explain your copay/coinsurance before your first visit. Direct access is available in Michigan—no referral needed in many cases.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials">
+      <h2>What Patients Say</h2>
+      <div class="grid">
+        <blockquote class="card">“I was back to running in 6 weeks after my ankle sprain. The one‑on‑one time made all the difference.” — A.M.</blockquote>
+        <blockquote class="card">“They listened, explained every step, and gave me a plan I could stick to. My shoulder finally feels normal.” — J.S.</blockquote>
+        <blockquote class="card">“Clean clinic, friendly staff, easy scheduling. Highly recommend.” — R.K.</blockquote>
+      </div>
+    </section>
+
+    <section id="location">
+      <h2>Location & Hours</h2>
+      <div class="grid">
+        <div class="card">
+          <p><strong>Address:</strong> 123 Main St, Your City, MI 48000</p>
+          <p><strong>Phone:</strong> <a href="tel:+15551234567">(555) 123‑4567</a> &nbsp;•&nbsp; <strong>Email:</strong> <a href="mailto:info@priorityhealthpt.com">info@priorityhealthpt.com</a></p>
+          <table aria-label="Business hours">
+            <tbody>
+              <tr><th scope="row">Mon</th><td>8:00 AM – 5:00 PM</td></tr>
+              <tr><th scope="row">Tue</th><td>9:00 AM – 7:00 PM</td></tr>
+              <tr><th scope="row">Wed</th><td>8:00 AM – 5:00 PM</td></tr>
+              <tr><th scope="row">Thu</th><td>9:00 AM – 7:00 PM</td></tr>
+              <tr><th scope="row">Fri</th><td>8:00 AM – 3:00 PM</td></tr>
+              <tr><th scope="row">Sat</th><td>By appointment</td></tr>
+              <tr><th scope="row">Sun</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+          <p class="note">Free parking behind the clinic. Wheelchair accessible.</p>
+        </div>
+        <div class="card">
+          <iframe class="map" title="Map to clinic" src="https://www.google.com/maps?q=123+Main+St+Your+City+MI&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Book an Appointment</h2>
+      <div class="grid">
+        <form class="card" action="https://formspree.io/f/your-id" method="POST" aria-label="Appointment request form">
+          <div class="row">
+            <label>First Name<input name="first_name" required></label>
+            <label>Last Name<input name="last_name" required></label>
+          </div>
+          <div class="row">
+            <label>Email<input type="email" name="email" required></label>
+            <label>Phone<input name="phone" required></label>
+          </div>
+          <div class="row">
+            <label>Preferred Date<input type="date" name="date"></label>
+            <label>Preferred Time<select name="time">
+              <option value="">Select…</option>
+              <option>Morning</option><option>Midday</option><option>Afternoon</option>
+            </select></label>
+          </div>
+          <label>Reason / Area of concern<textarea name="message" rows="4" placeholder="e.g., knee pain after soccer, post‑op week 3"></textarea></label>
+          <p class="note">Please do not include sensitive medical information. We’ll call or email to confirm.</p>
+          <button class="btn-solid" type="submit">Request Appointment</button>
+        </form>
+        <div class="card">
+          <h3>New Patient Info</h3>
+          <ul>
+            <li>Bring photo ID and insurance card.</li>
+            <li>Wear comfortable clothing for movement.</li>
+            <li>Arrive 10 minutes early for intake forms.</li>
+          </ul>
+          <p>Prefer to call? <a href="tel:+15551234567">(555) 123‑4567</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="y"></span> Priority Health Physical Therapy. All rights reserved.
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
